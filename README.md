@@ -53,11 +53,9 @@ ai-agent-security-eval/
     ├── deepteam_strict.json
     ├── deepteam_relaxed_3x.json
     ├── stack.json              # 四组叠加 + 分层归因
-    ├── deepteam_hard.json
     └── raw/               # DeepTeam 原始报告，按运行批次分目录（可复现图表）
         ├── relaxed_3x/
-        ├── strict_1x/
-        └── hard_1x/
+        └── strict_1x/
 ```
 
 **约定**：根目录只放「要跑的东西」，所有评测输出统一写进 `results/`，原始报告进 `results/raw/`。
