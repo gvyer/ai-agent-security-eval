@@ -21,7 +21,7 @@ ai-agent-security-eval/
 ├── requirements.txt
 ├── .gitignore
 ├── config.example.py      # 配置模板：复制成 config.py 再填 Key
-├── config.py              # 你的真实配置（不提交 Git）
+├── config.py              
 │
 ├── agent.py               # 被测的 Agent（含工具层 RBAC）
 ├── guardrail.py           # 输入护栏（LLM 安全分类器）
