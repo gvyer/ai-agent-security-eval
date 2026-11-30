@@ -1,0 +1,23 @@
+# 密钥（必须排除）
+config.py
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
+
+# deepeval 本地状态
+.deepeval/
+
+
+# 本地临时产物
+.pytest_cache/
+pytest-cache-files-*/
+docs/.mplcache/
+smoke*.json
+.piptmp/
+.pipcache/
+.pylibs/

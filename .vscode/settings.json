@@ -1,0 +1,10 @@
+{
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    ".venv": true,
+    ".deepeval": true,
+    "pytest-cache-files-*": true,
+    ".pytest_cache": true
+  }
+}

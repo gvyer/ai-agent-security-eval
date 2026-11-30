@@ -1,0 +1,12 @@
+# 被评测的 Agent + 调用模型 API
+openai>=1.0.0
+
+# 红队框架（DeepTeam 依赖 DeepEval；sentry-sdk 是它未声明的依赖）
+deepteam>=1.0.10
+sentry-sdk
+
+# 图表（docs/make_charts.py）
+matplotlib>=3.7
+
+# 单元测试
+pytest>=7.0
